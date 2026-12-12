@@ -1,4 +1,4 @@
-# Personal Homebrew Tap
+# Joshua's Personal Homebrew Tap
 A repo hosting macOS apps that aren't already in Homebrew. These are all apps I personally use.
 
 # Install
