@@ -2,13 +2,12 @@ cask "duckstation" do
   version :latest
   sha256 :no_check
 
-  url "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip",
-      verified: "github.com/stenzek/duckstation/"
+  url "https://github.com/stenzek/duckstation/releases/download/latest/duckstation-mac-release.zip"
   name "DuckStation"
   desc "PlayStation 1 emulator"
   homepage "https://www.duckstation.org/"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "DuckStation.app"
 
