@@ -1,6 +1,6 @@
 cask "gen1recomp" do
-  version "0.4.10"
-  sha256 "619386ad7e768cccee2d80211e552dcc1307a5571d0499c494fa4fd93e23779d"
+  version "0.4.12"
+  sha256 "fedfc8df543bd5c8b64ec97418ad5fd3768ec8a613b03ce1564c0f02de982533"
 
   url "https://github.com/bryanthaboi/gen1recomp/releases/download/v#{version}/gen1recomp-#{version}-macos.zip"
   name "Gen1Recomp"
