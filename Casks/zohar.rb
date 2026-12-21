@@ -1,6 +1,6 @@
 cask "zohar" do
-  version "0.3.1"
-  sha256 "75ff097aded53b230eddb8741ba6900bd74cf5b1836f9ce70edd193b8a294976"
+  version "0.4.1"
+  sha256 "e08d3f69cfb2db0c7054b032d79418c2a5e3248af25c4251028739267a1e8cee"
 
   url "https://github.com/OpokXeno/project-zohar/releases/download/#{version}/zohar-#{version}-macos-arm64.tar.gz"
   name "Project Zohar"
